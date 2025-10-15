@@ -99,14 +99,6 @@ Derived insights into:
 
 ---
 
-## 📁 Project Structure
-Ride_Booking_Analysis/
-│
-├── Ride_Booking_Analysis.ipynb # Main analysis notebook
-├── data/ # Dataset folder (if applicable)
-├── visuals/ # Exported charts/plots
-└── README.md # Project documentation
-
 ## 🏁 Conclusion
 This analysis provided an in-depth understanding of **ride booking patterns**, **customer and driver behavior**, and **operational trends**.  
 The insights can help ride-hailing businesses enhance performance, minimize cancellations, and improve customer satisfaction through **data-driven decision-making**.
